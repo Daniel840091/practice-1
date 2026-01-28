@@ -1,0 +1,8 @@
+x = float(5)    
+y = float(15.5) 
+z = float("5")   
+w = float("15.5")
+print(x)
+print(y)
+print(z)
+print(w)

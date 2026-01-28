@@ -1,0 +1,5 @@
+print("Hello!")
+print("I study at KBTU")
+print("I am 17")
+print(3)
+print(41)
